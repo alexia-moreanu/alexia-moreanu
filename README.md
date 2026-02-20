@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I am Alexia! 👋
 
 <!--
 **alexia-moreanu/alexia-moreanu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+🧠🔬💻🌍🧪📊 
+- Student at Minerva University
+- Double majoring in Natural Sciences and Computational Sciences
+- Studying across 7 cities and 4 continents
+- I build at the intersection of tech and biology
+
